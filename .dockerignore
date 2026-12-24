@@ -1,0 +1,13 @@
+**
+!requirements.txt
+!src/
+!src/*.py
+!registry/
+!registry/current_model.txt
+!registry/metadata.json
+!registry/train_stats.json
+!models/
+!models/churn_model_*.joblib
+!requirements-lab5.txt
+!data/
+!data/processed.csv
